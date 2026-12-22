@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <title>GAMEZONE - Kontakt</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GAME<span>ZONE</span></h1>
+    <p>YOUR WORLD OF GAMING</p>
+</header>
+
+<nav>
+    <a href="index.html">Početna</a>
+    <a href="games.html">Igrice</a>
+    <a href="about.html">O nama</a>
+    <a href="news.html">Novosti</a>
+    <a href="contact.html">Kontakt</a>
+</nav>
+
+<div class="page-title">
+    <h2>KONTAKT</h2>
+    <p>Tu smo za sva tvoja pitanja!</p>
+</div>
+
+<div class="content">
+
+    <h2>Kontakt informacije</h2>
+
+    <div class="contact-info">
+        <p><strong>Email:</strong> gamezone@example.com</p>
+        <p><strong>Telefon:</strong> +381 60 123 4567</p>
+        <p><strong>Lokacija:</strong> Srbija</p>
+        <p><strong>Radno vreme:</strong> Pon - Pet, 09:00 - 17:00</p>
+    </div>
+
+    <h2>Pošalji nam poruku</h2>
+
+    <p>
+        Ukoliko imaš pitanje, predlog ili želiš da se
+        raspitaš o nekoj igrici, popuni kontakt formu.
+    </p>
+
+    <form class="contact-form" action="#" method="post">
+
+        <label for="name">Ime i prezime:</label>
+        <input type="text" id="name" name="name" placeholder="Unesi ime i prezime" required>
+
+        <label for="email">Email adresa:</label>
+        <input type="email" id="email" name="email" placeholder="Unesi email adresu" required>
+
+        <label for="subject">Naslov poruke:</label>
+        <input type="text" id="subject" name="subject" placeholder="Unesi naslov" required>
+
+        <label for="game">Omiljena vrsta igrica:</label>
+        <select id="game" name="game">
+            <option value="akcione">Akcione</option>
+            <option value="avanturisticke">Avanturističke</option>
+            <option value="sportske">Sportske</option>
+            <option value="trke">Trke</option>
+            <option value="ostalo">Ostalo</option>
+        </select>
+
+        <label for="message">Tvoja poruka:</label>
+        <textarea id="message" name="message" rows="6" placeholder="Napiši svoju poruku..." required></textarea>
+
+        <button type="submit" class="button">POŠALJI PORUKU</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>© 2026 GAMEZONE | Sva prava zadržana</p>
+    <p>YOUR WORLD OF GAMING</p>
+</footer>
+
+</body>
+</html>
